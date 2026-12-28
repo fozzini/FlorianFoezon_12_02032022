@@ -1,50 +1,32 @@
-[![forthebadge](https://forthebadge.com/images/badges/made-with-javascript.svg)](https://forthebadge.com)
-[![forthebadge](https://forthebadge.com/images/badges/uses-css.svg)](https://forthebadge.com)
+# SportSee
 
-# SportSee : coaching app
+🇬🇧 Sports coaching dashboard with charts.
 
-SportSee aims at developing a coaching app to monitor your activity and helps you reach you goals.
+🇫🇷 Tableau de bord sportif avec graphiques.
 
-## Technologies
-- JS
-- CSS 
-- React
-- Recharts
+## Features
 
-## Authors
+- Daily activity, average sessions, performance radar and score
+- Nutrition figures
+- Data read from an API
 
-Florian Foezon
-Version: 1.0
-## Api server installation
+## Stack
 
-! important ! install first the server
+React 17, Recharts, Axios, Sass
 
-https://github.com/OpenClassrooms-Student-Center/P9-front-end-dashboard
+## Run it
 
-- Fork the repository
-- Clone it on your computer.
-### `yarn`
-- The yarn command will allow you to install the dependencies.
-### `yarn dev`
-- The yarn dev command will allow you to run the micro API.
+Requires Node.js 16.
 
+```bash
+npm install
+npm start
+```
 
-## App installation
+Start the [API](https://github.com/OpenClassrooms-Student-Center/P9-front-end-dashboard) first.
 
-- Fork the repository
-- Clone it on your computer.
+## Context
 
-### `npm install`
+Front-End Developer training at OpenClassrooms, 2021-2022. Brief and mock-ups supplied by OpenClassrooms, code by Florian Foezon.
 
-## display app
-
-### `npm start`
-
-During installation it will ask you to run the app on port 3001 due to port conflict.Validate by pressing "y"
-
-Runs the app in the development mode.\
-Open [http://localhost:3001](http://localhost:3001) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
+[foezon.com](https://foezon.com)
