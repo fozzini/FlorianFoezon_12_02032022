@@ -4,6 +4,8 @@
 
 🇫🇷 Tableau de bord sportif avec graphiques.
 
+<p dir="rtl">🇸🇦 لوحة متابعة رياضية مع رسوم بيانية.</p>
+
 ## Features
 
 - Daily activity, average sessions, performance radar and score
