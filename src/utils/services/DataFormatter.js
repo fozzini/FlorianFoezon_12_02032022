@@ -6,7 +6,7 @@
 export const MAIN_DATA_FORMATTER = (objet) =>{
   const data = [];
   const userScore = objet.score || objet.todayScore;
-  Object.assign(objet, { value: 100  ,value: userScore*100});
+  Object.assign(objet, { value: userScore*100 });
   data.splice(0,2,{ value: 100 } ,{value: userScore*100});
   return data;
 };

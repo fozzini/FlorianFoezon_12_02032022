@@ -16,7 +16,7 @@ React 17, Recharts, Axios, Sass
 
 ## Run it
 
-Requires Node.js 16.
+Requires Node.js 18 or later.
 
 ```bash
 npm install
